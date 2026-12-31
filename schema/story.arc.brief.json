@@ -1,0 +1,383 @@
+{
+  "$defs": {
+    "BriefRights": {
+      "additionalProperties": false,
+      "description": "Explicit rights carried by every story order.",
+      "properties": {
+        "audience": {
+          "type": "string"
+        },
+        "holder": {
+          "type": "string"
+        },
+        "license": {
+          "type": "string"
+        },
+        "territories": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        }
+      },
+      "required": [
+        "holder",
+        "license",
+        "territories",
+        "audience"
+      ],
+      "type": "object"
+    },
+    "StoryBeat": {
+      "additionalProperties": false,
+      "description": "One ordered narrative beat inside a `story.arc` work.",
+      "properties": {
+        "feel": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "focalizer": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "goal": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "id": {
+          "description": "Plain lowercase slug (e.g. \"crack\", \"collapse\", \"beat-1\"); never \"beat\".",
+          "type": "string"
+        },
+        "motifsUsed": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "obstacle": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "outcome": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "picture": {
+          "description": "Concrete observable action, object, or scene detail (show, don't tell).",
+          "type": "string"
+        },
+        "place": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "plotline": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "prose": {
+          "description": "Narrative telling of this beat.",
+          "type": "string"
+        },
+        "teller": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "time": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "title": {
+          "type": "string"
+        },
+        "turn": {
+          "type": "string"
+        },
+        "viewerKnows": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "who": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        }
+      },
+      "required": [
+        "id",
+        "title",
+        "turn",
+        "picture",
+        "prose"
+      ],
+      "type": "object"
+    },
+    "WrittenStory": {
+      "additionalProperties": false,
+      "description": "Structured story payload written by a model or handed in directly via `brief.written`.",
+      "properties": {
+        "arc": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "beats": {
+          "items": {
+            "$ref": "#/$defs/StoryBeat"
+          },
+          "type": "array"
+        },
+        "change": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "characters": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "chronology": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "conflict": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "ending": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "focalization": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "focalizer": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "grounding": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "motifs": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "narrator": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "opening": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "premise": {
+          "type": "string"
+        },
+        "setting": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "stakes": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "teller": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "theme": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "title": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "title",
+        "premise",
+        "beats"
+      ],
+      "type": "object"
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "Order brief for `story.arc`.",
+  "examples": [
+    {
+      "premise": "A proud baker patches a cracked oven stone until market eve forces an honest rebuild in front of her apprentice.",
+      "rights": {
+        "audience": "general",
+        "holder": "House",
+        "license": "CC-BY-4.0",
+        "territories": [
+          "001"
+        ]
+      },
+      "targetBeats": 3,
+      "title": "The cracked hearth stone"
+    },
+    {
+      "premise": "A proud baker patches a cracked oven stone until market eve forces an honest rebuild.",
+      "rights": {
+        "audience": "general",
+        "holder": "House",
+        "license": "CC-BY-4.0",
+        "territories": [
+          "001"
+        ]
+      },
+      "title": "The cracked hearth stone",
+      "written": {
+        "beats": [
+          {
+            "id": "crack",
+            "picture": "Charred loaf bottoms scraped onto a tray behind half-shut shutters.",
+            "prose": "Mara scrapes the burnt crusts off the first tray before Tomas turns from the flour bin.",
+            "title": "Scorched undersides",
+            "turn": "inciting",
+            "who": [
+              "Mara",
+              "Tomas"
+            ]
+          },
+          {
+            "id": "collapse",
+            "picture": "The hearth stone splits; Mara unbolts the street shutters and calls Tomas in.",
+            "prose": "When the stone cracks across the middle, Mara opens the shutters to the street and hands Tomas the chisel.",
+            "title": "Open shutters",
+            "turn": "climax",
+            "who": [
+              "Mara",
+              "Tomas"
+            ]
+          }
+        ],
+        "premise": "A proud baker patches a cracked oven stone until market eve forces an honest rebuild.",
+        "title": "The cracked hearth stone"
+      }
+    }
+  ],
+  "properties": {
+    "alt": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "audience": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "constraints": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "facts": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "premise": {
+      "type": "string"
+    },
+    "rights": {
+      "$ref": "#/$defs/BriefRights"
+    },
+    "seed": {
+      "format": "uint64",
+      "minimum": 0,
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "targetBeats": {
+      "format": "uint32",
+      "maximum": 32,
+      "minimum": 1,
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "title": {
+      "type": "string"
+    },
+    "written": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/WrittenStory"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    }
+  },
+  "required": [
+    "title",
+    "premise",
+    "rights"
+  ],
+  "title": "StoryBrief",
+  "type": "object"
+}

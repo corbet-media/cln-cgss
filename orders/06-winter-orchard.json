@@ -1,0 +1,68 @@
+{
+  "contract": 1,
+  "order": "0194e162-0000-7000-8000-000000000006",
+  "kind": "story.arc",
+  "work": "winter-orchard",
+  "zone": "private",
+  "requestedAt": "2026-12-28T20:06:00.000Z[Europe/Zurich]",
+  "brief": {
+    "title": "The magpie and the graft",
+    "premise": "A young magpie steals bright grafting tape until winter frost teaches it why the orchardist ties the shoots.",
+    "written": {
+      "title": "The magpie and the graft",
+      "premise": "A young magpie steals bright grafting tape until winter frost teaches it why the orchardist ties the shoots.",
+      "characters": ["Magpie", "Old orchardist"],
+      "conflict": "Bright theft versus fragile winter buds",
+      "stakes": "Survival of the grafted apple bough",
+      "change": "The bird returns the tape scraps to line the split bark",
+      "grounding": "invented",
+      "motifs": ["white tape", "apple scion"],
+      "arc": "heros-journey",
+      "opening": "world-first",
+      "chronology": "linear",
+      "focalization": "omniscient",
+      "narrator": "outside",
+      "ending": "circular",
+      "beats": [
+        {
+          "id": "orchard-row",
+          "title": "Fresh scions in March",
+          "turn": "setup",
+          "motifsUsed": ["white tape", "apple scion"],
+          "picture": "Rows of apple scions bound in white grafting tape along the south fence.",
+          "prose": "In March the orchardist binds twenty young apple scions in clean white tape while the magpie watches from the fence post."
+        },
+        {
+          "id": "stolen-ribbon",
+          "title": "Torn ribbon in the hawthorn",
+          "turn": "inciting",
+          "motifsUsed": ["white tape"],
+          "picture": "Beak tugging loose a strip of white tape into a high hawthorn nest.",
+          "prose": "By noon the bird strips three ribbons off the end tree and weaves them into its high hawthorn fork."
+        },
+        {
+          "id": "late-frost",
+          "title": "Black frost on bare wood",
+          "turn": "setback",
+          "motifsUsed": ["apple scion"],
+          "picture": "Split sap frozen white along the untaped union.",
+          "prose": "A black April frost splits the bare union overnight, leaving the untaped shoot brittle while wrapped neighbors hold."
+        },
+        {
+          "id": "return-ribbon",
+          "title": "Tape dropped by the pruning basket",
+          "turn": "resolution",
+          "motifsUsed": ["white tape", "apple scion"],
+          "picture": "Torn white tape laid neatly inside the woven pruning basket at dawn.",
+          "prose": "Next morning the orchardist finds two tangled strips of white tape dropped inside his basket beneath the surviving scion."
+        }
+      ]
+    },
+    "rights": {
+      "holder": "House",
+      "license": "CC-BY-4.0",
+      "territories": ["001"],
+      "audience": "general"
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "contract": 1,
+  "order": "0194e162-0000-7000-8000-000000000008",
+  "kind": "story.arc",
+  "work": "market-bell",
+  "zone": "private",
+  "requestedAt": "2026-12-28T20:08:00.000Z[Europe/Zurich]",
+  "brief": {
+    "title": "Five crates before six",
+    "premise": "Each hour before dawn adds another grower's crate to a village stall until the square opens.",
+    "written": {
+      "title": "Five crates before six",
+      "premise": "Each hour before dawn adds another grower's crate to a village stall until the square opens.",
+      "grounding": "invented",
+      "arc": "accumulation",
+      "opening": "detail-reveal",
+      "chronology": "linear",
+      "focalization": "internal-single",
+      "narrator": "audience-as-actor",
+      "ending": "resolved",
+      "beats": [
+        {
+          "id": "crate-one",
+          "title": "Four o'clock leeks",
+          "turn": "setup",
+          "picture": "One damp crate of tied leeks beside your chalk slate.",
+          "prose": "You set down the first wet crate of leeks under the awning before the streetlights blink off."
+        },
+        {
+          "id": "crate-three",
+          "title": "Five o'clock pears and rye",
+          "turn": "escalation",
+          "picture": "Three crates stacked shoulder high as bread baskets join the row.",
+          "prose": "You clear space on the trestle as orchard pears and warm rye loaves fill the middle planks."
+        },
+        {
+          "id": "square-opens",
+          "title": "Six o'clock bell",
+          "turn": "climax",
+          "picture": "Full wooden table lit by morning sun as the town bell strikes six.",
+          "prose": "You wipe the slate clean and flip the open sign just as the first baskets cross the cobbles."
+        }
+      ]
+    },
+    "rights": {
+      "holder": "House",
+      "license": "CC-BY-4.0",
+      "territories": ["001"],
+      "audience": "general"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "contract": 1,
+  "order": "0194e162-0000-7000-8000-000000000402",
+  "kind": "story.arc",
+  "language": "en-GB",
+  "zone": "public",
+  "work": "line-outlined-cai",
+  "entries": {
+    "brand": "northline",
+    "story": "craft-arc",
+    "outline": "problem-first",
+    "tone": "clear"
+  },
+  "brief": {
+    "title": "Open shutters at Northline",
+    "premise": "A proud baker lets her apprentice inspect the cracked hearth stone before noon.",
+    "rights": {
+      "holder": "House",
+      "license": "CC-BY-4.0",
+      "territories": ["001"],
+      "audience": "general"
+    }
+  },
+  "requestedAt": "2026-12-29T12:05:00.000Z[UTC]"
+}

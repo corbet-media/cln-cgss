@@ -1,0 +1,56 @@
+contract = 1
+about = "Two-beat craft repair parable for cgs-line story verification."
+state = "draft"
+
+[fields]
+character = ["taut", "grounded", "humane"]
+signature = "One physical flaw betrays the maker before words do."
+never = ["never invent miracles", "never preach a closing moral"]
+characters = ["Mara: master baker", "Tomas: apprentice"]
+conflict = "Pride against a cracked hearth stone"
+stakes = "Market reputation and next season's oven"
+change = "Mara stops hiding the flaw and rebuilds beside Tomas"
+grounding = "invented"
+setting = "Mountain bakehouse in late autumn"
+audience = "General reader"
+theme = "Honest repair begins in full view"
+genre = ["parable", "drama"]
+motifs = ["cracked stone", "iron chisel"]
+arc = "problem-transformation"
+opening = "detail-reveal"
+chronology = "linear"
+focalization = "internal-single"
+focalizer = "Mara"
+narrator = "outside"
+teller = "chronicler"
+ending = "resolved"
+
+[[part]]
+id = "crack"
+about = "Hidden flaw revealed by scorched loaves."
+
+[part.fields]
+turn = "inciting"
+who = ["Mara", "Tomas"]
+goal = "Pass morning loaves onto the market tray"
+obstacle = "Heat leaks along the split stone"
+outcome = "Tomas sees the charred undersides"
+picture = "Charred loaf bottoms scraped onto an iron cooling rack."
+feel = "tight tension"
+place = "bakehouse"
+time = "before dawn"
+
+[[part]]
+id = "rebuild"
+about = "Open repair with apprentice before market bell."
+
+[part.fields]
+turn = "climax"
+who = ["Mara", "Tomas"]
+goal = "Replace the split stone before noon"
+obstacle = "Exposed mistake in view of the street"
+outcome = "Both fit a clean lime slab together"
+picture = "Mara unbolts the street shutters and hands Tomas the iron chisel."
+feel = "steady relief"
+place = "bakehouse"
+time = "midday"

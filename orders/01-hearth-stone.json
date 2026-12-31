@@ -1,0 +1,66 @@
+{
+  "contract": 1,
+  "order": "0194e162-0000-7000-8000-000000000001",
+  "kind": "story.arc",
+  "work": "hearth-stone",
+  "zone": "private",
+  "requestedAt": "2026-12-28T20:01:00.000Z[Europe/Zurich]",
+  "brief": {
+    "title": "The cracked hearth stone",
+    "premise": "A baker hides a cracked oven stone until market eve forces an honest rebuild with her apprentice.",
+    "written": {
+      "title": "The cracked hearth stone",
+      "premise": "A baker hides a cracked oven stone until market eve forces an honest rebuild with her apprentice.",
+      "characters": ["Mara: proud baker hiding the flaw", "Tomas: apprentice who spots the crust"],
+      "conflict": "Pride against an unfixable hearth crack",
+      "stakes": "Shop standing on market day",
+      "change": "Mara opens the shutters and rebuilds the hearth with Tomas",
+      "grounding": "invented",
+      "setting": "A stone bakehouse in late autumn",
+      "motifs": ["cracked stone", "scorched crust"],
+      "arc": "three-act",
+      "opening": "detail-reveal",
+      "chronology": "linear",
+      "focalization": "internal-single",
+      "focalizer": "Mara",
+      "narrator": "outside",
+      "ending": "resolved",
+      "beats": [
+        {
+          "id": "crack",
+          "title": "Scorched undersides",
+          "turn": "inciting",
+          "who": ["Mara", "Tomas"],
+          "goal": "Get morning loaves onto the rack before market opens",
+          "obstacle": "Uneven heat leaks through the cracked stone",
+          "outcome": "Mara hides the damaged loaves and blames the flour",
+          "picture": "Charred loaf bottoms scraped onto an iron tray behind half-shut wooden shutters.",
+          "feel": "tight, evasive tension",
+          "viewerKnows": "The reader sees the cracked stone while Mara blames the mill.",
+          "motifsUsed": ["cracked stone", "scorched crust"],
+          "prose": "Mara scrapes the scorched crust off six loaves before Tomas looks up from the scale. She blames the damp autumn rye while keeping her palm over the hairline gap in the hearth."
+        },
+        {
+          "id": "collapse",
+          "title": "Open shutters",
+          "turn": "climax",
+          "who": ["Mara", "Tomas"],
+          "goal": "Save the festival bake",
+          "obstacle": "The hearth stone splits mid-bake",
+          "outcome": "Mara stops hiding and rebuilds with Tomas in plain view",
+          "picture": "The stone splits in two; Mara unbolts the street shutters and hands Tomas the chisel.",
+          "feel": "exposed, then relieved",
+          "viewerKnows": "Tomas and the street see the split stone Mara tried to conceal.",
+          "motifsUsed": ["cracked stone"],
+          "prose": "At midnight the stone parts with a flat crack under the third batch. Mara walks to the street wall, unbolts both shutters, and hands Tomas the cold chisel."
+        }
+      ]
+    },
+    "rights": {
+      "holder": "House",
+      "license": "CC-BY-4.0",
+      "territories": ["001"],
+      "audience": "general"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "contract": 1,
+  "order": "0194e162-0000-7000-8000-000000000401",
+  "kind": "story.arc",
+  "zone": "private",
+  "work": "line-hearth-cai",
+  "entries": {
+    "brand": "northline",
+    "story": "craft-arc",
+    "tone": "clear"
+  },
+  "brief": {
+    "title": "The cracked hearth stone",
+    "premise": "A baker hides a cracked stone until market eve forces an open rebuild.",
+    "targetBeats": 2,
+    "seed": 7,
+    "rights": {
+      "holder": "House",
+      "license": "CC-BY-4.0",
+      "territories": ["001"],
+      "audience": "general"
+    }
+  },
+  "requestedAt": "2026-12-29T12:00:00.000Z[UTC]"
+}

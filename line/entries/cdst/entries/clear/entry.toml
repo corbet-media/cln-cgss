@@ -1,0 +1,35 @@
+contract = 1
+about = "Plain, concrete narrative tone for cgs-line verification."
+state = "draft"
+
+[fields]
+character = ["clear", "candid", "grounded"]
+signature = "Short active clauses anchored on visible objects."
+never = ["never use cliché openers"]
+formality = "neutral"
+warmth = "warm"
+enthusiasm = "matter-of-fact"
+respect = "candid"
+directness = "direct"
+certainty = "balanced"
+speaker = "impersonal"
+reader = "impersonal"
+language-tag = "en-GB"
+written-for = "prose"
+sentence-structure = "paratactic"
+sentence-rhythm = "steady"
+sentence-length = 12
+paragraph-length = 3
+grammatical-voice = "active"
+tense = "present"
+vocabulary = "everyday"
+concreteness = "concrete"
+figurative-language = "literal"
+contractions = "never"
+prefer-words = ["utilize -> use"]
+aside-marks = ["none"]
+heading-case = "sentence"
+list-use = "prose-only"
+emphasis = ["none"]
+exclamation-marks = "never"
+emoji = "never"

@@ -1,0 +1,53 @@
+{
+  "contract": 1,
+  "order": "0194e162-0000-7000-8000-000000000007",
+  "kind": "story.arc",
+  "work": "server-migration",
+  "zone": "private",
+  "requestedAt": "2026-12-28T20:07:00.000Z[Europe/Zurich]",
+  "brief": {
+    "title": "Midnight cutover on rack three",
+    "premise": "An operations engineer traces a stalled database cutover back to a forgotten read-only flag.",
+    "written": {
+      "title": "Midnight cutover on rack three",
+      "premise": "An operations engineer traces a stalled database cutover back to a forgotten read-only flag.",
+      "grounding": "composite",
+      "arc": "problem-transformation",
+      "opening": "inside-action",
+      "chronology": "in-medias-res",
+      "focalization": "internal-single",
+      "focalizer": "narrator",
+      "narrator": "participant",
+      "ending": "resolved",
+      "beats": [
+        {
+          "id": "amber-alarm",
+          "title": "Writes failing at midnight",
+          "turn": "inciting",
+          "picture": "Amber LED pulsing on rack three while write queues climb.",
+          "prose": "I watch the write queue jump past four hundred items thirty seconds after we flip the DNS pointer."
+        },
+        {
+          "id": "earlier-snapshot",
+          "title": "The afternoon replica flag",
+          "turn": "escalation",
+          "picture": "Diff line showing read_only=on left inside the boot script.",
+          "prose": "Six hours earlier I had cloned the staging boot config without clearing the replica read-only lock."
+        },
+        {
+          "id": "clean-drain",
+          "title": "Green queue before one",
+          "turn": "resolution",
+          "picture": "Queue depth counter dropping to zero on the terminal.",
+          "prose": "Clearing the single lock lets the backlog drain in twelve seconds, and I add a preflight write test to our cutover checklist."
+        }
+      ]
+    },
+    "rights": {
+      "holder": "House",
+      "license": "CC-BY-4.0",
+      "territories": ["001"],
+      "audience": "general"
+    }
+  }
+}

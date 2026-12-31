@@ -1,0 +1,54 @@
+{
+  "contract": 1,
+  "order": "0194e162-0000-7000-8000-000000000009",
+  "kind": "story.arc",
+  "work": "salt-harbour",
+  "zone": "private",
+  "words": "Keep the salt weigher quiet and grounded; avoid melodrama.",
+  "requestedAt": "2026-12-28T20:09:00.000Z[Europe/Zurich]",
+  "brief": {
+    "title": "The salt weigher's ledger",
+    "premise": "A harbour weigher trims one ounce off his measure for friendship and loses his berth when a storm tests the cargo.",
+    "written": {
+      "title": "The salt weigher's ledger",
+      "premise": "A harbour weigher trims one ounce off his measure for friendship and loses his berth when a storm tests the cargo.",
+      "grounding": "invented",
+      "arc": "freytag-pyramid",
+      "opening": "question",
+      "chronology": "nonlinear",
+      "focalization": "internal-single",
+      "focalizer": "Bram",
+      "narrator": "outside",
+      "ending": "bittersweet",
+      "beats": [
+        {
+          "id": "brass-weight",
+          "title": "A filed brass ounce",
+          "turn": "setup",
+          "picture": "A scratched brass weight hidden behind a salt sack.",
+          "prose": "Bram keeps the filed ounce weight in his wool pocket long after the weighhouse closes."
+        },
+        {
+          "id": "storm-audit",
+          "title": "Ballast short by three sacks",
+          "turn": "climax",
+          "picture": "Wet ledger page spread beneath an oil lamp on the quay.",
+          "prose": "When the schooner lists on the shoal, the harbour master checks the true brass bar against Bram's entries."
+        },
+        {
+          "id": "keys-returned",
+          "title": "Keys on the scale pan",
+          "turn": "resolution",
+          "picture": "Two iron weighhouse keys resting in the empty brass pan.",
+          "prose": "Bram sets the weighhouse keys inside the empty pan and walks back up the gravel road before dawn."
+        }
+      ]
+    },
+    "rights": {
+      "holder": "House",
+      "license": "CC-BY-4.0",
+      "territories": ["001"],
+      "audience": "general"
+    }
+  }
+}

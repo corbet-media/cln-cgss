@@ -1,0 +1,59 @@
+{
+  "contract": 1,
+  "order": "0194e162-0000-7000-8000-000000000003",
+  "kind": "story.arc",
+  "work": "train-platform",
+  "zone": "private",
+  "requestedAt": "2026-12-28T20:03:00.000Z[Europe/Zurich]",
+  "brief": {
+    "title": "Three winter crossings",
+    "premise": "Two commuters share bench space across three snowstorms without ever trading names.",
+    "written": {
+      "title": "Three winter crossings",
+      "premise": "Two commuters share bench space across three snowstorms without ever trading names.",
+      "characters": ["Coat with brass buttons", "Violin case"],
+      "conflict": "Quiet distance versus shared cold",
+      "stakes": "An unspoken morning ritual before the line closes",
+      "change": "One leaves a wool glove on the empty seat on the final morning",
+      "grounding": "invented",
+      "arc": "episodic",
+      "opening": "question",
+      "chronology": "linear",
+      "focalization": "external",
+      "narrator": "outside",
+      "ending": "open",
+      "beats": [
+        {
+          "id": "november-sleet",
+          "title": "First sleet on track two",
+          "turn": "vignette",
+          "picture": "A scratched violin case sliding three inches along a wet oak bench to make room.",
+          "feel": "guarded quiet",
+          "prose": "At six-forty the violin case slides to the iron armrest as soon as boots crunch up the stairs."
+        },
+        {
+          "id": "january-frost",
+          "title": "Thermos lid in January",
+          "turn": "vignette",
+          "picture": "A steel thermos cap set between two wool sleeves on the bench.",
+          "feel": "spare warmth",
+          "prose": "Two months later a steel cap of black tea stands halfway along the plank, steam rising past both collars until the local pulls in."
+        },
+        {
+          "id": "march-thaw",
+          "title": "One glove on the dry plank",
+          "turn": "return",
+          "picture": "A single grey glove resting beside the timetable notice after the final run.",
+          "feel": "quiet parting",
+          "prose": "On the last Friday of the branch schedule, the bench sits empty except for one folded wool glove weighted under a ticket stub."
+        }
+      ]
+    },
+    "rights": {
+      "holder": "House",
+      "license": "CC-BY-4.0",
+      "territories": ["001"],
+      "audience": "general"
+    }
+  }
+}

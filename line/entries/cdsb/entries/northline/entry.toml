@@ -1,0 +1,17 @@
+contract = 1
+about = "Sample craft workshop brand for cgs-line story verification."
+state = "draft"
+
+[fields]
+character = ["exact", "patient", "plain"]
+signature = "Warm paper ground with cobalt contour lines and brass tools."
+never = ["boastful claims", "overblown promises"]
+accent = "#1D4ED8"
+ground = "#F8F7F4"
+ink = "#141615"
+polarity = "light"
+mark-form = "combination"
+mark-rendering = "monoline"
+display-name = "Northline Press"
+short-name = "Northline"
+slogan = "Exact craft kept in the open."

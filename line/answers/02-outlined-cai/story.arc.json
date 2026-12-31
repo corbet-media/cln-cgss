@@ -1,0 +1,30 @@
+{
+  "title": "Open shutters at Northline",
+  "premise": "A proud baker lets her apprentice inspect the cracked hearth stone before noon.",
+  "characters": ["Mara", "Tomas"],
+  "conflict": "Secrecy against honest repair",
+  "stakes": "Next season's bread trade",
+  "change": "Both inspect the stone and plan the rebuild in full view",
+  "grounding": "invented",
+  "motifs": ["cracked stone", "iron chisel"],
+  "beats": [
+    {
+      "id": "crack",
+      "title": "Dark seam near the flue",
+      "turn": "inciting",
+      "who": ["Mara", "Tomas"],
+      "picture": "Black soot tracing the hairline crack along the centre brick.",
+      "motifsUsed": ["cracked stone"],
+      "prose": "Cold air slips through the dark seam beneath the centre loaves. Mara points straight at the soot line without speaking."
+    },
+    {
+      "id": "rebuild",
+      "title": "Clean mortar on the sill",
+      "turn": "climax",
+      "who": ["Mara", "Tomas"],
+      "picture": "Fresh lime mortar spread beside the lifted brick course.",
+      "motifsUsed": ["iron chisel"],
+      "prose": "Tomas lifts the outer course cleanly with the heavy iron chisel. Mara sets fresh lime mortar along the cool stone sill."
+    }
+  ]
+}

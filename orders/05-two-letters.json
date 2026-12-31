@@ -1,0 +1,46 @@
+{
+  "contract": 1,
+  "order": "0194e162-0000-7000-8000-000000000005",
+  "kind": "story.arc",
+  "work": "two-letters",
+  "zone": "private",
+  "rough": true,
+  "requestedAt": "2026-12-28T20:05:00.000Z[Europe/Zurich]",
+  "brief": {
+    "title": "Two letters in a cedar box",
+    "premise": "Two siblings read opposite accounts of the same summer storm from their grandfather's desk.",
+    "written": {
+      "title": "Two letters in a cedar box",
+      "premise": "Two siblings read opposite accounts of the same summer storm from their grandfather's desk.",
+      "grounding": "invented",
+      "arc": "three-act",
+      "opening": "contrast-pair",
+      "chronology": "frame",
+      "focalization": "internal-multiple",
+      "narrator": "multiple",
+      "ending": "bittersweet",
+      "beats": [
+        {
+          "id": "cedar-box",
+          "title": "Two envelopes side by side",
+          "turn": "setup",
+          "picture": "Two unposted envelopes dated the same July Tuesday on a bare cedar lid.",
+          "prose": "Lukas opens the blue envelope while Clara unfolds the grey page from the same July afternoon."
+        },
+        {
+          "id": "storm-accounts",
+          "title": "Same hailstorm, two barns",
+          "turn": "climax",
+          "picture": "A notched timber beam pictured differently in each letter.",
+          "prose": "One letter describes saving the orchard roof alone; the other thanks a neighbour who never entered the yard."
+        }
+      ]
+    },
+    "rights": {
+      "holder": "House",
+      "license": "CC-BY-4.0",
+      "territories": ["001"],
+      "audience": "general"
+    }
+  }
+}

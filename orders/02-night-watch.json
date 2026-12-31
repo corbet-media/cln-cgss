@@ -1,0 +1,75 @@
+{
+  "contract": 1,
+  "order": "0194e162-0000-7000-8000-000000000002",
+  "kind": "story.arc",
+  "work": "night-watch",
+  "zone": "private",
+  "requestedAt": "2026-12-28T20:02:00.000Z[Europe/Zurich]",
+  "brief": {
+    "title": "The third bell on pier four",
+    "premise": "A harbour watchman traces a phantom fog bell and learns his predecessor wired it to warn of silting.",
+    "written": {
+      "title": "The third bell on pier four",
+      "premise": "A harbour watchman traces a phantom fog bell and learns his predecessor wired it to warn of silting.",
+      "characters": ["Henrik: new night watchman", "Nora: retired lock keeper"],
+      "conflict": "Uncovering why the bell rings only on low spring tides",
+      "stakes": "Morning freighter grounding on the inner bar",
+      "change": "Henrik sounds the silt warning and logs the hidden buoy chain",
+      "grounding": "invented",
+      "arc": "kishotenketsu",
+      "opening": "inside-action",
+      "chronology": "linear",
+      "focalization": "internal-variable",
+      "narrator": "outside",
+      "ending": "twist",
+      "beats": [
+        {
+          "id": "fog-bell",
+          "title": "Three strikes in the fog",
+          "turn": "setup",
+          "who": ["Henrik"],
+          "picture": "A brass clapper swinging without a rope above black slack water.",
+          "feel": "alert curiosity",
+          "focalizer": "Henrik",
+          "prose": "Henrik raises his storm lamp when the unrigged bell on pier four strikes three times in dead air. No boat wake touches the pilings."
+        },
+        {
+          "id": "chain-lead",
+          "title": "Copper wire under the piling",
+          "turn": "development",
+          "who": ["Henrik"],
+          "picture": "Salt-crusted copper wire bolted beneath the tide gauge.",
+          "feel": "steady focus",
+          "focalizer": "Henrik",
+          "prose": "He hooks a boat pole under the lowest plank and pulls up a taut copper lead running straight toward the sandbar."
+        },
+        {
+          "id": "lock-ledger",
+          "title": "Nora's pencil mark",
+          "turn": "shift",
+          "who": ["Nora", "Henrik"],
+          "picture": "A folded tide chart pinned inside the lockhouse cupboard with a float diagram.",
+          "feel": "sudden clarity",
+          "focalizer": "Nora",
+          "prose": "Nora lays her old chart over the table and points to the buried float she rigged ten winters ago so low keel clearance pulls the bell."
+        },
+        {
+          "id": "harbour-signal",
+          "title": "Red lantern at dawn",
+          "turn": "resolution",
+          "who": ["Henrik"],
+          "picture": "Red signal lantern hoisted beside the harbour logbook.",
+          "feel": "calm resolve",
+          "focalizer": "Henrik",
+          "prose": "Henrik hoists the draft warning before the pilot cutter clears the outer wall and writes the float line into the permanent watch log."
+        }
+      ]
+    },
+    "rights": {
+      "holder": "House",
+      "license": "CC-BY-4.0",
+      "territories": ["001"],
+      "audience": "general"
+    }
+  }
+}

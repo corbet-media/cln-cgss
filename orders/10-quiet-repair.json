@@ -1,0 +1,32 @@
+{
+  "contract": 1,
+  "order": "0194e162-0000-7000-8000-000000000010",
+  "kind": "story.arc",
+  "work": "quiet-repair",
+  "zone": "private",
+  "rough": true,
+  "requestedAt": "2026-12-28T20:10:00.000Z[Europe/Zurich]",
+  "brief": {
+    "title": "Rough placeholder for clocktower beat",
+    "premise": "A watchmaker replaces a worn brass escapement pin before noon chimes.",
+    "written": {
+      "title": "Rough placeholder for clocktower beat",
+      "premise": "A watchmaker replaces a worn brass escapement pin before noon chimes.",
+      "beats": [
+        {
+          "id": "worn-pin",
+          "title": "Escapement slips at eleven",
+          "turn": "inciting",
+          "picture": "Brass tooth catching against a bent steel pin.",
+          "prose": "Rough beat: the clockmaker spots the slipped pin at eleven-twenty."
+        }
+      ]
+    },
+    "rights": {
+      "holder": "House",
+      "license": "CC-BY-4.0",
+      "territories": ["001"],
+      "audience": "general"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+contract = 1
+about = "Two-part problem-solution outline for cgs-line verification."
+state = "draft"
+
+[fields]
+character = ["lean", "sequential"]
+signature = "Name the fault cleanly, then show the concrete repair."
+never = ["never postpone the fault past part one"]
+aim = "inform"
+progression = "problem-solution"
+flow = "linear"
+
+[[part]]
+id = "problem"
+about = "Establish the concrete fault."
+
+[part.fields]
+role = "problem"
+
+[[part]]
+id = "remedy"
+about = "Demonstrate the direct repair."
+
+[part.fields]
+role = "solution"

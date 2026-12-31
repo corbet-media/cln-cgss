@@ -1,0 +1,69 @@
+{
+  "contract": 1,
+  "order": "0194e162-0000-7000-8000-000000000004",
+  "kind": "story.arc",
+  "work": "founder-workshop",
+  "zone": "private",
+  "requestedAt": "2026-12-28T20:04:00.000Z[Europe/Zurich]",
+  "brief": {
+    "title": "How the cellar bindery stayed open",
+    "premise": "A documented account of a small Swiss bindery surviving a flooded press room by switching to hand-sewn repair runs.",
+    "facts": [
+      "The river flooded the lower workshop in June 2021.",
+      "Two electric guillotines were lost.",
+      "Local libraries contracted hand-sewn archival repairs for fourteen months."
+    ],
+    "constraints": ["Stick strictly to recorded facts; invent no quotes or characters"],
+    "written": {
+      "title": "How the cellar bindery stayed open",
+      "premise": "A documented account of a small Swiss bindery surviving a flooded press room by switching to hand-sewn repair runs.",
+      "characters": ["The cellar bindery", "Regional parish libraries"],
+      "conflict": "Loss of power cutting equipment during summer peak",
+      "stakes": "Permanent closure of the workshop",
+      "change": "The shop pivots to manual archival restoration",
+      "grounding": "factual",
+      "arc": "problem-transformation",
+      "opening": "world-first",
+      "chronology": "linear",
+      "focalization": "external",
+      "narrator": "outside",
+      "ending": "resolved",
+      "beats": [
+        {
+          "id": "baseline-shop",
+          "title": "Two guillotines below street level",
+          "turn": "setup",
+          "picture": "Stacks of trimmed signatures beside two cast-iron paper cutters.",
+          "prose": "Before June 2021 the bindery ran short trade editions on two electric guillotines in the lower stone room."
+        },
+        {
+          "id": "june-flood",
+          "title": "River water over the motors",
+          "turn": "inciting",
+          "picture": "Silt line three feet up the oak press frame.",
+          "prose": "When the river topped the courtyard drain in June, floodwater ruined both motors and left the cutting room dark."
+        },
+        {
+          "id": "archival-pivot",
+          "title": "Linen thread and bone folders",
+          "turn": "turning-point",
+          "picture": "Hand-sewn parish registers clamped in wooden finishing presses.",
+          "prose": "Instead of waiting months for replacement drives, the workshop took on hand-sewn archival repairs for regional libraries."
+        },
+        {
+          "id": "fourteen-months",
+          "title": "Fourteen months of steady bench work",
+          "turn": "resolution",
+          "picture": "Completed cloth-bound ledgers stacked by parish box.",
+          "prose": "Fourteen months of library repair contracts carried the rent until the restored presses returned to service."
+        }
+      ]
+    },
+    "rights": {
+      "holder": "House",
+      "license": "CC-BY-4.0",
+      "territories": ["001"],
+      "audience": "general"
+    }
+  }
+}
